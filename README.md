@@ -9,7 +9,7 @@ I also explain the codes in this blog. (Japanese Only)
 
 ## Changes from upstream
 
-This repository is a fork of [YoHana19/HumanParticleEffect](https://github.com/YoHana19/HumanParticleEffect). Relative to upstream `master` at `a10966c`, it is 5 commits ahead (GitHub compare: ahead 5, behind 0):
+This repository is a fork of [YoHana19/HumanParticleEffect](https://github.com/YoHana19/HumanParticleEffect). Relative to upstream `master` at `a10966c`, the fork's five original commits are (the documentation-only commit adding this section is separate):
 
 - `83f0f9b` — **add a debug ui ; add holokit**: embeds the HoloKit XR Plugin (`com.holoi.xr.holokit` 1.0.0) with its XR loader/settings and native iOS library; upgrades the project from Unity 2019.3.4f1 to Unity 2021.2.2f1 and updates URP, AR Foundation, ARKit, Shader Graph, and Visual Effect Graph packages; adds a debug UI button that calls `HumanParticle.debugMode()` to log the names of the current `PositionMap` and `ColorMap` textures.
 - `03ba82a` — **update**: renames `Assets/HumanParticle` to `Assets/HumanParticleEffect`, removes the old `HumanParticle_Sample` scene, and updates project settings.
